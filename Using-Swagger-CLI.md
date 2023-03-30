@@ -1,3 +1,6 @@
+1. Swagger CLI is part of the devcontainer, so rebuild if necessary
+   * You can also just manually install it: ` npm install -g @apidevtools/swagger-cli`
+
 1. Navigate to the directory where your OpenAPI YAML file is located.
 
 1. Run the following command to validate the YAML file: `swagger-cli validate <file.yaml>`

@@ -21,8 +21,9 @@ We are also working on creating a mockup UI using React (Create React App). You 
 ```
 yarn install
 yarn start
-This will start a development server that you can access in your web browser at http://localhost:3000.
 ```
+
+This will start a development server that you can access in your web browser at http://localhost:3000.
 
 # GitFlow
 Finally, we are using GitFlow to manage our development process. Make sure you are familiar with GitFlow and follow the guidelines outlined in the repository wiki for reviewing pull requests and merging branches.

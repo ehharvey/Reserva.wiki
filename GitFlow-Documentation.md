@@ -1,6 +1,6 @@
 1. Clone the repository: Begin by cloning the repository to your local machine using the Git command line or a Git client.
 
-1. Create a new branch for each feature: Use Gitflow to create a new branch for each feature you work on. Make sure to give the branch a descriptive name that indicates the purpose of the changes you'll be making.
+1. Create a new branch for each feature: Create a new branch for each feature off main you work on. Make sure to give the branch a descriptive name that indicates the purpose of the changes you'll be making.
 
 1. Keep your branches short-lived: Each branch should focus on one specific aspect of the code, and should only exist for as long as it takes to complete the changes. This approach makes it easier to review and merge changes, and helps prevent merge conflicts.
 
